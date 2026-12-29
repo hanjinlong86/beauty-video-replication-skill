@@ -15,8 +15,8 @@ Given a reference video or photo, it extracts pose, action, expression, camera, 
 6. **Background replacement (ask-first)** — before generating from a reference, ask the user whether to replace the background to avoid the original work. No: keep original background. Yes: reverse-engineer the original background's style elements, expand/polish into a same-style different-scene background prompt; character and pose unchanged.
 
 ## Example images
-- `images/character-card-example.webp` — initial character card
-- `images/outfit-card-example.webp` — winter outfit card
-- `images/outfit-card-example-2.webp` — grey/black outfit card
+- `images/character-card-example.jpg` — initial character card
+- `images/outfit-card-example.jpg` — winter outfit card
+- `images/outfit-card-example-2.jpg` — grey/black outfit card
 
 Full skill text: `SKILL.md` (Chinese, 2200+ lines). Chinese intro: `README.md`.

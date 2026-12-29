@@ -38,8 +38,8 @@
 ## 来源
 持续自学约 7556 条去重来源合并；主人喂入：金慢慢建模脸长文、sleepy-character-lab 资产库、fal Muse Video 2 UGC 指南、Palash AI UGC Kit、衣装集、姿势衣橱 MCP、缪斯岛翻车对照卡。只学方法写法，原创不整段套用。
 ## 示例图片
-- images/character-card-example.webp 初始角色卡
-- images/outfit-card-example.webp 冬装穿搭卡
-- images/outfit-card-example-2.webp 灰黑穿搭卡
+- images/character-card-example.jpg 初始角色卡
+- images/outfit-card-example.jpg 冬装穿搭卡
+- images/outfit-card-example-2.jpg 灰黑穿搭卡
 
 英文版介绍见 README_EN.md。完整技能正文见 SKILL.md。
